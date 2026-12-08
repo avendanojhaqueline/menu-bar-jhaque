@@ -5,5 +5,12 @@
         "categoria": "comida",
         "precio": 3.5,
         "imagen": "Gemini_Generated_Image_joa31rjoa31rjoa3.jfif"
+    },
+    {
+        "id": 2,
+        "nombre": "patatas bravas",
+        "categoria": "comida",
+        "precio": 1.5,
+        "imagen": "patatasBravas.png"
     }
 ]
