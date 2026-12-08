@@ -12,5 +12,12 @@
         "categoria": "comida",
         "precio": 1.5,
         "imagen": "patatasBravas.png"
+    },
+    {
+        "id": 3,
+        "nombre": "botellin heineken",
+        "categoria": "bebidas",
+        "precio": 1.5,
+        "imagen": "botellin_heineken.png"
     }
 ]
