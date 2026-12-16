@@ -19,5 +19,12 @@
         "categoria": "bebidas",
         "precio": 1.5,
         "imagen": "botellin_heineken.png"
+    },
+    {
+        "id": 4,
+        "nombre": "pollo broaster",
+        "categoria": "comida",
+        "precio": 12.0,
+        "imagen": "pollo_broaster.jpg"
     }
 ]
