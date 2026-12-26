@@ -26,5 +26,12 @@
         "categoria": "comida",
         "precio": 12.0,
         "imagen": "pollo_broaster.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "jarra con limon",
+        "categoria": "bebidas",
+        "precio": 3.0,
+        "imagen": "chicharron.jpg"
     }
 ]
