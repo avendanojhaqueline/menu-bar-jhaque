@@ -29,10 +29,10 @@
     },
     {
         "id": 5,
-        "nombre": "jarra con limon",
+        "nombre": "jarra de cerveza",
         "categoria": "bebidas",
         "precio": 3.0,
-        "imagen": "chicharron.jpg"
+        "imagen": "jarra_cerveza_normal.png"
     },
     {
         "id": 6,
