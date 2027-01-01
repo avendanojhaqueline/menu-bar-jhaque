@@ -33,5 +33,12 @@
         "categoria": "bebidas",
         "precio": 3.0,
         "imagen": "chicharron.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "copa jb",
+        "categoria": "bebidas",
+        "precio": 5.5,
+        "imagen": "jbcopa.png"
     }
 ]
