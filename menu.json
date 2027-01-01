@@ -40,5 +40,12 @@
         "categoria": "bebidas",
         "precio": 5.5,
         "imagen": "jbcopa.png"
+    },
+    {
+        "id": 7,
+        "nombre": "cubo de heineken",
+        "categoria": "bebidas",
+        "precio": 10.0,
+        "imagen": "cubo_de_cerveza.png"
     }
 ]
