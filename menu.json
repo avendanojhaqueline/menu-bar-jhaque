@@ -47,5 +47,12 @@
         "categoria": "bebidas",
         "precio": 10.0,
         "imagen": "cubo_de_cerveza.png"
+    },
+    {
+        "id": 8,
+        "nombre": "tercio estrella de galicia",
+        "categoria": "bebidas",
+        "precio": 2.5,
+        "imagen": "tercio_estrella_de_galicia.png"
     }
 ]
